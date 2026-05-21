@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { SITE_URL, WHATSAPP, PHONE_DISPLAY, EMAIL } from '@/lib/constants';
 import './globals.css';
 
-const TITLE = 'Mayank — Performance Marketer | Meta Ads & Lead Gen for India & UAE';
+const TITLE = 'Mayank Performance Marketer Meta Ads and Lead Generation India UAE';
 const DESCRIPTION =
   "Mayank is a performance marketer running Meta Ads for migration agencies, real estate and travel brands in India and the UAE. Qualified leads, not vanity posts. Free 20-minute funnel audit on WhatsApp.";
 const KEYWORDS = [

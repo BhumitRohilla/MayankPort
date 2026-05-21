@@ -218,7 +218,6 @@ function CaseRow({ c, idx }: { c: Case; idx: number }) {
         <div
           style={{
             marginTop: 4,
-            flex: 1,
             minHeight: 120,
             border: '1px solid var(--line)',
             borderRadius: 14,
