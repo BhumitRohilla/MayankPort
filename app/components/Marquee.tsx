@@ -33,6 +33,7 @@ export default function Marquee() {
         {row.map((it, i) => (
           <span
             key={i}
+            className="marquee-item"
             style={{
               display: 'inline-flex',
               alignItems: 'center',

@@ -75,6 +75,7 @@ function CaseRow({ c, idx }: { c: Case; idx: number }) {
       }}
     >
       <div
+        className="case-meta"
         style={{
           padding: '32px 36px',
           borderRight: '1px solid var(--line)',
@@ -134,9 +135,10 @@ function CaseRow({ c, idx }: { c: Case; idx: number }) {
         </div>
 
         <blockquote
+          className="case-quote"
           style={{
-            margin: '28px 0 0',
-            padding: '16px 18px',
+            margin: '20px 0 0',
+            padding: '14px 16px',
             background: 'var(--surface)',
             borderLeft: `2px solid ${ACCENT}`,
             borderRadius: '0 10px 10px 0',
@@ -151,7 +153,7 @@ function CaseRow({ c, idx }: { c: Case; idx: number }) {
           {c.quote}
           <footer
             className="mono"
-            style={{ marginTop: 10, fontSize: 12, color: 'var(--fg-3)' }}
+            style={{ marginTop: 6, fontSize: 12, color: 'var(--fg-3)' }}
           >
             — {c.author}
           </footer>
@@ -294,6 +296,7 @@ export default function Results() {
         </div>
 
         <div
+          className="trust-strip"
           style={{
             marginTop: 60,
             padding: '28px 32px',
@@ -318,6 +321,7 @@ export default function Results() {
             Trusted by founders in
           </div>
           <div
+            className="trust-cities"
             style={{
               display: 'flex',
               alignItems: 'center',

@@ -5,6 +5,7 @@ import { WhatsAppIcon, PhoneIcon } from './icons';
 export default function Hero() {
   return (
     <section
+      className="hero"
       style={{ position: 'relative', paddingTop: 140, paddingBottom: 80, overflow: 'hidden' }}
       aria-labelledby="hero-heading"
     >
@@ -30,7 +31,7 @@ export default function Hero() {
         }}
       />
 
-      <div style={{ position: 'relative', maxWidth: 1240, margin: '0 auto', padding: '0 32px' }}>
+      <div className="hero-inner" style={{ position: 'relative', maxWidth: 1240, margin: '0 auto', padding: '0 32px' }}>
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 28 }}>
           <span
             style={{
@@ -81,6 +82,7 @@ export default function Hero() {
           <span style={{ color: ACCENT, position: 'relative' }}>
             Start booking calls.
             <svg
+              className="hero-squiggle"
               viewBox="0 0 600 18"
               preserveAspectRatio="none"
               aria-hidden="true"
@@ -230,6 +232,8 @@ export default function Hero() {
           ].map((s, i) => (
             <div
               key={i}
+              className="stat-tile"
+              data-idx={i}
               style={{
                 padding: '22px 24px',
                 borderRight: i < 3 ? '1px solid var(--line)' : 'none',
@@ -247,6 +251,7 @@ export default function Hero() {
                 {s.k}
               </div>
               <div
+                className="stat-value"
                 style={{
                   marginTop: 10,
                   fontSize: 38,

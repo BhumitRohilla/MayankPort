@@ -51,7 +51,8 @@ function FooterCol({
 export default function Footer() {
   return (
     <footer
-      style={{ padding: '48px 32px 36px', borderTop: '1px solid var(--line)', background: 'var(--bg)' }}
+      className="site-footer"
+      style={{ borderTop: '1px solid var(--line)', background: 'var(--bg)' }}
     >
       <div
         className="footer-grid"

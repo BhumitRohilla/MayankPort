@@ -185,6 +185,10 @@ button {
   animation: glow-pulse 2.6s ease-in-out infinite;
 }
 
+.site-footer {
+  padding: 48px 32px 96px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .live-dot,
@@ -226,6 +230,17 @@ button {
     flex-direction: column;
     align-items: flex-start !important;
   }
+  /* Section padding */
+  .hero {
+    padding-top: 110px !important;
+    padding-bottom: 60px !important;
+  }
+  .hero-inner,
+  .case-row > div,
+  .trust-strip {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
 }
 
 @media (max-width: 640px) {
@@ -233,9 +248,111 @@ button {
     display: none !important;
   }
   .case-stats {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: 1fr 1fr !important;
   }
   .footer-grid {
     grid-template-columns: 1fr !important;
+  }
+
+  /* Hero scales down on phones */
+  .hero {
+    padding-top: 96px !important;
+  }
+  /* The squiggle underline mis-aligns once the headline wraps onto more lines. */
+  .hero-squiggle {
+    display: none !important;
+  }
+  .hero h1 {
+    font-size: clamp(40px, 13vw, 64px) !important;
+    line-height: 1 !important;
+  }
+  .hero p {
+    font-size: 16px !important;
+  }
+  .hero .stat-value {
+    font-size: 26px !important;
+  }
+  .hero .stat-tile {
+    padding: 16px 16px !important;
+  }
+  /* Marquee a touch smaller */
+  .marquee-item {
+    font-size: 18px !important;
+    gap: 18px !important;
+    padding-right: 18px !important;
+  }
+  /* Section headers */
+  section h2 {
+    font-size: clamp(32px, 8vw, 48px) !important;
+  }
+  /* Trust strip stacks */
+  .trust-strip {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    padding: 22px 20px !important;
+  }
+  .trust-cities {
+    justify-content: flex-start !important;
+    gap: 16px !important;
+  }
+  .trust-cities > span {
+    font-size: 16px !important;
+  }
+  /* Services + final CTA tighter */
+  section[id='services'],
+  section[id='results'] {
+    padding-top: 80px !important;
+    padding-bottom: 60px !important;
+  }
+  section[id='contact'] {
+    padding-top: 90px !important;
+    padding-bottom: 80px !important;
+  }
+  section[id='contact'] h2 {
+    font-size: clamp(36px, 10vw, 64px) !important;
+  }
+  /* Service cards padding */
+  .service-card {
+    padding: 20px !important;
+  }
+  .service-card h3 {
+    font-size: 26px !important;
+    margin-top: 24px !important;
+  }
+  /* Case row inner */
+  .case-row > div {
+    padding: 24px 20px !important;
+  }
+  .case-row h3 {
+    font-size: 24px !important;
+  }
+  .case-stats > div > div:nth-child(2) {
+    font-size: 22px !important;
+  }
+  /* Bundle banner */
+  .bundle-banner {
+    padding: 20px !important;
+    gap: 16px !important;
+  }
+  /* Footer */
+  .site-footer {
+    padding: 36px 20px !important;
+  }
+  /* Floating WA — smaller, doesn't overlap */
+  .floating-wa {
+    width: 52px !important;
+    height: 52px !important;
+    bottom: 14px !important;
+    left: 14px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 38px !important;
+  }
+  .hero .stat-value {
+    font-size: 22px !important;
   }
 }
